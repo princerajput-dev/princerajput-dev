@@ -9,8 +9,9 @@ I build Android applications with **Kotlin** and **Jetpack Compose**, focusing o
 - 🎨 Declarative UI with Jetpack Compose
 - 🤝 Open to collaborating on Android projects
 
+--- 
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=princerajput-dev"></img>
 ---
-
 ### Tech Stack
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)

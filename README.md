@@ -1,1 +1,20 @@
-# princerajput-dev-princerajput-dev
+
+# Hi, I'm Prince 👋
+
+### Android Developer | Kotlin | Jetpack Compose
+
+I build Android applications with **Kotlin** and **Jetpack Compose**, focusing on clean, modern user interfaces and thoughtful mobile experiences.
+
+- 📱 Android development with Kotlin
+- 🎨 Declarative UI with Jetpack Compose
+- 🤝 Open to collaborating on Android projects
+
+---
+
+### Tech Stack
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
+
+---

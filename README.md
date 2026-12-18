@@ -16,6 +16,9 @@ I build Android applications with **Kotlin** and **Jetpack Compose**, focusing o
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white) 
+
+---
+<img width=400 src='https://github-readme-stats.vercel.app/api/top-langs/?username=princerajput-dev&theme=vue-dark&show_icons=true&hide_border=true&layout=compact' /> 
 
 ---

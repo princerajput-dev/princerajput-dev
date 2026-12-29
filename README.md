@@ -19,9 +19,6 @@ I build Android applications with **Kotlin** and **Jetpack Compose**, focusing o
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white) 
 
 ---
-<img width=400 src='https://github-readme-stats.vercel.app/api/top-langs/?username=princerajput-dev&theme=vue-dark&show_icons=true&hide_border=true&layout=compact' /> 
-
----
 ### 📫 Connect With Me
 
 <p align="left">
